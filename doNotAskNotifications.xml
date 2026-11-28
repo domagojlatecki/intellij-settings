@@ -3,6 +3,7 @@
     <option name="idToDisplayName">
       <map>
         <entry key="play2" value="Play 2" />
+        <entry key="updates.plugins.autoupdate.notification" value="Enable auto-update for plugins" />
       </map>
     </option>
   </component>
